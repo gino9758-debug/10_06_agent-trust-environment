@@ -1,6 +1,6 @@
 # agent-trust-environment
 
-智能体高信任环境 - 03_01_agent-trust-environment（把 agent 从「盯着用」扩到「放手并行」的环境搭建方法论）
+智能体高信任环境 - 10_06_agent-trust-environment（把 agent 从「盯着用」扩到「放手并行」的环境搭建方法论）
 
 ## 这个技能做什么
 
@@ -25,8 +25,11 @@
 agent-trust-environment/
   ├── references/
   │   └── templates.md
+  ├── .gitignore
+  ├── LICENSE
   ├── README.md
-  └── SKILL.md
+  ├── SKILL.md
+  └── repo-name.txt
 ```
 
 ## 说明
